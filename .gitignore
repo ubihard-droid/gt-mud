@@ -1,0 +1,21 @@
+# Bases SQLite temporales que generan el demo y el benchmark
+*.db
+mud_demo.db
+bench.db
+
+# Doc de difusión (trabajo interno, no va al repo público)
+PROMOCION.md
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+*.db-wal
+*.db-shm
+*.egg-info/
+dist/
+build/
+memory/
+
